@@ -6,10 +6,13 @@
 ![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white)
 ![Status](https://img.shields.io/badge/status-early%20prototype-orange)
 ![Claude Code](https://img.shields.io/badge/built%20with-Claude%20Code-D97757)
+[![itch.io](https://img.shields.io/badge/itch.io-play-FA5C5C?logo=itchdotio&logoColor=white)](https://cesarstrandberg.itch.io/bedrot-simulator)
+![Steam](https://img.shields.io/badge/Steam-coming%20soon-1b2838?logo=steam&logoColor=white)
 
 <!-- ![Gameplay](docs/gameplay.gif) -->
 
-🌐 **Website & Waitlist**
+▶ **[Play it on itch.io](https://cesarstrandberg.itch.io/bedrot-simulator)** · 🎮 **Steam page coming soon**
+<!-- TODO: replace with the Steam link: [Wishlist on Steam](https://store.steampowered.com/app/XXXXXX) -->
 
 > [!WARNING]
 > Early prototype. Expect bugs.
